@@ -1,5 +1,6 @@
 """Rule-based and ML-assisted security log analysis for SentinelX."""
 from __future__ import annotations
+
 import pandas as pd
 from sklearn.ensemble import IsolationForest
 
@@ -11,14 +12,33 @@ MITRE = {
     "anomaly": ("T1078", "Valid Accounts"),
 }
 
+
 def _severity(score: int) -> str:
-    if score >= 85: return "Critical"
-    if score >= 65: return "High"
-    if score >= 35: return "Medium"
+    if score >= 85:
+        return "Critical"
+    if score >= 65:
+        return "High"
+    if score >= 35:
+        return "Medium"
     return "Low"
 
-def analyze_logs(logs: pd.DataFrame, failed_threshold: int = 5,
-                 window_minutes: int = 10) -> dict:
+
+def analyze_logs(
+    logs: pd.DataFrame,
+    failed_threshold: int = 5,
+    window_minutes: int = 10,
+) -> dict:
+    """Analyse a DataFrame of authentication events.
+
+    Threshold and window are positive integers. Invalid timestamps are ignored.
+    """
+    if not isinstance(logs, pd.DataFrame):
+        raise TypeError("logs must be a pandas DataFrame")
+    if isinstance(failed_threshold, bool) or not isinstance(failed_threshold, int) or failed_threshold < 1:
+        raise ValueError("failed_threshold must be a positive integer")
+    if isinstance(window_minutes, bool) or not isinstance(window_minutes, int) or window_minutes < 1:
+        raise ValueError("window_minutes must be a positive integer")
+
     missing = REQUIRED - set(logs.columns)
     if missing:
         raise ValueError(f"Missing required columns: {', '.join(sorted(missing))}")
