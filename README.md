@@ -81,6 +81,10 @@ GitHub Actions runs the test suite on pushes and pull requests.
 - Do not upload confidential production logs or personal data to a public repository or third-party service.
 - Validate detections against your environment before operational use.
 
+## Analyst workflow
+
+See [docs/analyst-triage-playbook.md](docs/analyst-triage-playbook.md) for a repeatable validation checklist, common false positives, evidence capture guidance, and safe escalation practices.
+
 ## Future enhancements
 - Splunk HEC integration for approved lab events
 - Windows Event Log / Sysmon ingestion
