@@ -85,6 +85,8 @@ GitHub Actions runs the test suite on pushes and pull requests.
 
 See [docs/analyst-triage-playbook.md](docs/analyst-triage-playbook.md) for a repeatable validation checklist, common false positives, evidence capture guidance, and safe escalation practices.
 
+See [docs/alert-quality-checklist.md](docs/alert-quality-checklist.md) for a compact pre-escalation review of event quality, context, model limitations, evidence capture and safe handling.
+
 ## Future enhancements
 - Splunk HEC integration for approved lab events
 - Windows Event Log / Sysmon ingestion
