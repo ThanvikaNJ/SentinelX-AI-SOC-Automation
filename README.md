@@ -87,6 +87,8 @@ See [docs/analyst-triage-playbook.md](docs/analyst-triage-playbook.md) for a rep
 
 See [docs/alert-quality-checklist.md](docs/alert-quality-checklist.md) for a compact pre-escalation review of event quality, context, model limitations, evidence capture and safe handling.
 
+See [docs/alert-severity-rubric.md](docs/alert-severity-rubric.md) for a human-reviewed severity rubric that complements the heuristic risk score.
+
 ## Future enhancements
 - Splunk HEC integration for approved lab events
 - Windows Event Log / Sysmon ingestion
