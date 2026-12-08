@@ -89,6 +89,8 @@ See [docs/alert-quality-checklist.md](docs/alert-quality-checklist.md) for a com
 
 See [docs/alert-severity-rubric.md](docs/alert-severity-rubric.md) for a human-reviewed severity rubric that complements the heuristic risk score.
 
+See [docs/production-log-handling-checklist.md](docs/production-log-handling-checklist.md) before using any non-synthetic telemetry.
+
 ## Future enhancements
 - Splunk HEC integration for approved lab events
 - Windows Event Log / Sysmon ingestion
