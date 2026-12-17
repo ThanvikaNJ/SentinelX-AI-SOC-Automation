@@ -91,6 +91,8 @@ See [docs/alert-severity-rubric.md](docs/alert-severity-rubric.md) for a human-r
 
 See [docs/production-log-handling-checklist.md](docs/production-log-handling-checklist.md) before using any non-synthetic telemetry.
 
+Use [docs/alert-disposition-record.md](docs/alert-disposition-record.md) to record evidence, analyst disposition, escalation approval, and closure consistently.
+
 ## Future enhancements
 - Splunk HEC integration for approved lab events
 - Windows Event Log / Sysmon ingestion
