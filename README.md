@@ -104,3 +104,8 @@ Use [docs/alert-disposition-record.md](docs/alert-disposition-record.md) to reco
 ## Author
 **Thanvika N. J.**  
 Cybersecurity | SOC Analysis | AI-assisted Threat Detection
+
+
+## AI-agent threat activity playbook
+
+See [docs/ai-agent-offensive-framework-detection-playbook.md](docs/ai-agent-offensive-framework-detection-playbook.md) for a defensive SOC workflow covering endpoint, identity, DNS, proxy, firewall and cloud audit telemetry, investigation steps, false-positive checks and analyst escalation. It is informed by the [CISA alert updated 15 December 2026](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks).
