@@ -1,0 +1,7 @@
+[
+  {"event_id":"EVT-1001","timestamp":"2026-12-24T08:10:00Z","host":"LAB-WIN-01","event_type":"process_burst"},
+  {"event_id":"EVT-1002","timestamp":"2026-12-24T08:10:08Z","host":"LAB-WIN-01","event_type":"process_burst"},
+  {"event_id":"EVT-1003","timestamp":"2026-12-24T08:10:12Z","host":"LAB-WIN-01","event_type":"external_ai_api_egress"},
+  {"event_id":"EVT-1004","timestamp":"2026-12-24T08:12:00Z","host":"LAB-WIN-02","event_type":"edr_disabled"},
+  {"event_id":"EVT-1005","timestamp":"2026-12-24T08:15:00Z","host":"LAB-WIN-03","event_type":"auth_failure_burst"}
+]
