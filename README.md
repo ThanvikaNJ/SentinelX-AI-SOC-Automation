@@ -109,3 +109,14 @@ Cybersecurity | SOC Analysis | AI-assisted Threat Detection
 ## AI-agent threat activity playbook
 
 See [docs/ai-agent-offensive-framework-detection-playbook.md](docs/ai-agent-offensive-framework-detection-playbook.md) for a defensive SOC workflow covering endpoint, identity, DNS, proxy, firewall and cloud audit telemetry, investigation steps, false-positive checks and analyst escalation. It is informed by the [CISA alert updated 15 December 2026](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks).
+
+
+### Agentic Activity Hunt — SOC Mini Lab
+A defensive event-correlation lab for synthetic endpoint, identity and network telemetry. It highlights endpoint-protection disablement, repeated automation bursts, external AI/API egress and correlated identity changes. Includes Python detection logic, synthetic events, unit tests and an analyst workflow. See [project README](blue-team-labs/agentic-activity-hunt/README.md).
+
+Run it with:
+
+```bash
+python blue-team-labs/agentic-activity-hunt/hunt.py
+python -m unittest discover -s blue-team-labs/agentic-activity-hunt -p 'test_*.py' -v
+```
