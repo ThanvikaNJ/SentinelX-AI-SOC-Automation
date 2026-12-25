@@ -1,0 +1,21 @@
+title: Authentication Burst Followed by Success
+id: 3b2d1c40-8a2a-4c2d-9e11-001122334455
+status: experimental
+description: Illustrative correlation rule; map fields and tune threshold to local baseline.
+logsource:
+  category: authentication
+  product: windows
+detection:
+  selection_fail:
+    EventID: 4625
+  selection_success:
+    EventID: 4624
+  timeframe: 5m
+  condition: selection_fail | count() by TargetUserName > 8 and selection_success
+falsepositives:
+  - Approved vulnerability scans
+  - Misconfigured services
+level: medium
+tags:
+  - attack.credential_access
+  - attack.t1110
