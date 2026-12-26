@@ -1,0 +1,5 @@
+timestamp,host,event_type,details
+2026-12-26T08:00:00Z,LAB-WIN-01,process_burst,Unusual number of child processes in short interval
+2026-12-26T08:00:12Z,LAB-WIN-01,security_tool_stopped,Endpoint protection service stopped in lab
+2026-12-26T08:00:30Z,LAB-WIN-01,unusual_outbound,New external destination after process burst
+2026-12-26T08:10:00Z,LAB-LINUX-01,process_burst,Expected software installation activity
