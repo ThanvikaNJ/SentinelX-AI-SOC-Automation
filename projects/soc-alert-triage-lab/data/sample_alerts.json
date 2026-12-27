@@ -1,0 +1,6 @@
+[
+  {"alert_id":"LAB-001","type":"failed_login_burst","count":14,"host":"lab-workstation"},
+  {"alert_id":"LAB-002","type":"security_tool_disabled","count":1,"host":"lab-endpoint"},
+  {"alert_id":"LAB-003","type":"unusual_outbound","count":1,"host":"lab-server"},
+  {"alert_id":"LAB-004","type":"unknown_event","count":1,"host":"lab-host"}
+]
