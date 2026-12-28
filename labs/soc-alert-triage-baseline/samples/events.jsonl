@@ -1,0 +1,3 @@
+{"event_id":"AUTH-001","user":"analyst1","failed_logins":14,"privilege_change":false,"endpoint_protection_disabled":false,"rare_outbound_destination":false}
+{"event_id":"EDR-002","user":"workstation7","failed_logins":0,"privilege_change":true,"endpoint_protection_disabled":true,"rare_outbound_destination":true}
+{"event_id":"NET-003","user":"workstation2","failed_logins":1,"privilege_change":false,"endpoint_protection_disabled":false,"rare_outbound_destination":true}
