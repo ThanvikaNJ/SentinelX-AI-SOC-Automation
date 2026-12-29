@@ -1,0 +1,6 @@
+{"timestamp":"2026-12-29T03:10:00Z","host":"LAB-WIN-01","user":"analyst-test","event_type":"process_start","image":"powershell.exe","command_line":"powershell -File approved_inventory.ps1","approved_job":true}
+{"timestamp":"2026-12-29T03:12:00Z","host":"LAB-WIN-02","user":"unknown-test","event_type":"auth_failure","source_ip":"192.0.2.44","approved_job":false}
+{"timestamp":"2026-12-29T03:12:04Z","host":"LAB-WIN-02","user":"unknown-test","event_type":"auth_failure","source_ip":"192.0.2.44","approved_job":false}
+{"timestamp":"2026-12-29T03:12:08Z","host":"LAB-WIN-02","user":"unknown-test","event_type":"auth_failure","source_ip":"192.0.2.44","approved_job":false}
+{"timestamp":"2026-12-29T03:13:00Z","host":"LAB-WIN-02","user":"unknown-test","event_type":"security_control_change","control":"endpoint_protection","state":"disabled","approved_job":false}
+{"timestamp":"2026-12-29T03:14:00Z","host":"LAB-WIN-02","user":"unknown-test","event_type":"network_connection","destination":"198.51.100.77","bytes_out":9500000,"approved_job":false}
