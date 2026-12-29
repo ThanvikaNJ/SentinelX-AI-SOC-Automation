@@ -1,0 +1,30 @@
+title: Possible Agentic Automation Burst With Defense Impairment
+id: 8d1b6a4e-9e0c-4f5c-8e12-202612290001
+status: experimental
+description: >
+  Correlates a burst of process or authentication activity with a security
+  control being disabled. Tune thresholds to the environment and validate
+  with endpoint and identity telemetry before production use.
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection_suspicious_process:
+    CommandLine|contains:
+      - 'powershell'
+      - 'curl'
+      - 'python'
+  condition: selection_suspicious_process
+fields:
+  - Computer
+  - User
+  - Image
+  - CommandLine
+falsepositives:
+  - Approved software deployment or administration automation
+  - IT troubleshooting and vulnerability scanning
+level: medium
+tags:
+  - attack.execution
+  - attack.command-and-scripting-interpreter
+  - attack.defense-evasion
