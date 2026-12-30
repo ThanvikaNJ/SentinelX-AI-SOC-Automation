@@ -1,0 +1,32 @@
+title: Suspicious Burst of Agent and Security Tool Execution
+id: 7b6f9f52-5b3c-4b8d-9f5e-1e6f0f5c2030
+status: experimental
+description: Flags rapid repeated execution of common scripting and security utilities for analyst review. Tune process names and thresholds to the local environment.
+author: SentinelX Lab
+date: 2026/12/30
+references:
+  - https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks
+tags:
+  - attack.execution
+  - attack.t1059
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection_shells:
+    Image|endswith:
+      - '\\powershell.exe'
+      - '\\pwsh.exe'
+      - '\\cmd.exe'
+      - '\\python.exe'
+  selection_tools:
+    Image|endswith:
+      - '\\nmap.exe'
+      - '\\curl.exe'
+      - '\\wget.exe'
+      - '\\git.exe'
+  condition: 1 of selection_*
+falsepositives:
+  - Developer build scripts and approved automation
+  - IT administration and vulnerability assessment tools
+level: medium
