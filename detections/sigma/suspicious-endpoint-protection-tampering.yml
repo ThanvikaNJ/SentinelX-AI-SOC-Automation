@@ -1,0 +1,26 @@
+title: Potential Endpoint Protection Tampering
+id: 4c0b4f61-97e0-4f68-9b85-9a0a2b6f4a31
+status: experimental
+description: Detects process activity that may indicate an attempt to disable or tamper with endpoint protection. Validate field mappings for your EDR or Windows telemetry source.
+references:
+  - https://attack.mitre.org/techniques/T1562/001/
+author: SentinelX lab
+date: 2026/12/31
+tags:
+  - attack.defense-evasion
+  - attack.t1562.001
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection:
+    CommandLine|contains:
+      - 'Set-MpPreference'
+      - 'DisableRealtimeMonitoring'
+      - 'sc stop'
+      - 'Stop-Service'
+  condition: selection
+falsepositives:
+  - Approved endpoint maintenance
+  - Security product upgrades
+level: high
