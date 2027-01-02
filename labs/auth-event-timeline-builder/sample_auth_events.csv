@@ -1,0 +1,6 @@
+timestamp,username,source_ip,event,status
+2027-01-02T08:14:00+05:30,analyst,192.0.2.10,login,success
+2027-01-02T08:16:00+05:30,admin,198.51.100.24,login,failure
+2027-01-02T08:17:00+05:30,admin,198.51.100.24,login,failure
+2027-01-02T08:19:00+05:30,admin,198.51.100.24,login,success
+2027-01-02T08:23:00+05:30,analyst,192.0.2.10,logout,success
